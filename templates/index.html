@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SmartFit — Fitness Band Recommender</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="bg-blur"></div>
+  <div class="bg-blur bg-blur-2"></div>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="brand-badge">SF</span>
+        <span>SmartFit</span>
+      </div>
+      <a class="nav-link" href="#" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Find your perfect fitness band</h1>
+      <p class="subtitle">Set your budget, tune priorities, and we’ll recommend the best matches.</p>
+    </section>
+
+    <section class="grid">
+      <!-- Form Card -->
+      <div class="card card-form">
+        <form id="prefForm">
+          <div class="grid-2">
+            <div class="field">
+              <label class="label">Currency</label>
+              <div class="segmented">
+                <input type="radio" name="currency" id="cur_inr" value="INR" checked>
+                <label for="cur_inr">₹ INR</label>
+                <input type="radio" name="currency" id="cur_usd" value="USD">
+                <label for="cur_usd">$ USD</label>
+              </div>
+            </div>
+            <div class="field">
+              <label class="label">Budget</label>
+              <input type="number" id="budget" value="5000" min="500" step="100" class="input" />
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <h3 class="section-title">Priorities</h3>
+          <div class="grid-2">
+            <div class="field">
+              <label class="label with-badge">
+                Heart Rate
+                <span id="p_hr_v" class="badge">8</span>
+              </label>
+              <input type="range" id="p_hr" min="0" max="10" value="8" class="range" />
+            </div>
+
+            <div class="field">
+              <label class="label with-badge">
+                Steps
+                <span id="p_steps_v" class="badge">6</span>
+              </label>
+              <input type="range" id="p_steps" min="0" max="10" value="6" class="range" />
+            </div>
+
+            <div class="field">
+              <label class="label with-badge">
+                Battery
+                <span id="p_batt_v" class="badge">7</span>
+              </label>
+              <input type="range" id="p_batt" min="0" max="10" value="7" class="range" />
+            </div>
+
+            <div class="field">
+              <label class="label with-badge">
+                Sleep accuracy
+                <span id="p_sleep_v" class="badge">6</span>
+              </label>
+              <input type="range" id="p_sleep" min="0" max="10" value="6" class="range" />
+            </div>
+
+            <div class="field">
+              <label class="label with-badge">
+                GPS quality
+                <span id="p_gps_v" class="badge">5</span>
+              </label>
+              <input type="range" id="p_gps" min="0" max="10" value="5" class="range" />
+            </div>
+
+            <div class="field">
+              <label class="label with-badge">
+                App ecosystem
+                <span id="p_ecosys_v" class="badge">5</span>
+              </label>
+              <input type="range" id="p_ecosys" min="0" max="10" value="5" class="range" />
+            </div>
+
+            <div class="field">
+              <label class="label with-badge">
+                Sensors
+                <span id="p_sensors_v" class="badge">4</span>
+              </label>
+              <input type="range" id="p_sensors" min="0" max="10" value="4" class="range" />
+            </div>
+
+            <div class="field">
+              <label class="label with-badge">
+                Connectivity
+                <span id="p_conn_v" class="badge">4</span>
+              </label>
+              <input type="range" id="p_conn" min="0" max="10" value="4" class="range" />
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <h3 class="section-title">Must‑have</h3>
+          <div class="toggles">
+            <label class="toggle">
+              <input type="checkbox" id="m_wp" />
+              <span class="slider"></span>
+              <span class="text">Waterproof</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" id="m_sleep" checked />
+              <span class="slider"></span>
+              <span class="text">Sleep</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" id="m_gps" />
+              <span class="slider"></span>
+              <span class="text">GPS</span>
+            </label>
+          </div>
+
+          <div class="divider"></div>
+
+          <h3 class="section-title">Filters (optional)</h3>
+          <div class="grid-2">
+            <div class="field">
+              <label class="label">Category</label>
+              <select id="filter_category" class="input select">
+                <option value="">All</option>
+                <option value="smartwatch">Smartwatch</option>
+                <option value="band">Band</option>
+                <option value="tracker">Tracker</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="label">Brand</label>
+              <input type="text" id="filter_brand" class="input" placeholder="e.g., Amazfit, Xiaomi" />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary">Recommend</button>
+        </form>
+      </div>
+
+      <!-- Results Column -->
+      <div>
+        <div class="card card-results">
+          <h3 class="section-title">Top recommendations</h3>
+          <div id="results" class="results-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© SmartFit</span>
+      <span class="muted">Made with ❤️ for better choices</span>
+    </div>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

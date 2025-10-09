@@ -1,0 +1,51 @@
+id,name,brand,price_inr,hr_accuracy,step_accuracy,battery_days,waterproof,spo2,sleep_tracking,gps,display_type,weight_grams,expert_rating
+1,Mi Smart Band 8,Xiaomi,2999,8.2,8.1,14,1,1,1,0,AMOLED,27,8.4
+2,Redmi Smart Band Pro,Xiaomi,3499,8.0,7.8,12,1,1,1,0,AMOLED,25,8.1
+3,Amazfit Band 7,Amazfit,4999,8.5,8.3,18,1,1,1,0,AMOLED,28,8.7
+4,Amazfit Bip 3 Pro,Amazfit,5999,8.3,8.2,14,1,1,1,1,TFT,33,8.6
+5,Fitbit Inspire 3,Fitbit,8999,9.0,8.8,10,1,1,1,0,AMOLED,23,9.0
+6,Fitbit Charge 5,Fitbit,12999,9.2,9.0,7,1,1,1,1,AMOLED,29,9.2
+7,Noise ColorFit Pulse 3,Noise,1999,7.5,7.2,7,1,1,1,0,TFT,35,7.6
+8,Noise ColorFit Pro 4,Noise,3499,7.8,7.5,7,1,1,1,0,TFT,36,7.8
+9,Realme Band 2,Realme,2499,7.6,7.4,10,1,1,1,0,TFT,27,7.7
+10,OnePlus Band,OnePlus,2799,7.7,7.5,14,1,1,1,0,AMOLED,24,7.9
+11,Honor Band 6,Honor,3999,8.1,8.0,14,1,1,1,0,AMOLED,29,8.3
+12,Samsung Galaxy Fit 2,Samsung,4999,8.2,8.1,15,1,1,1,0,AMOLED,21,8.4
+13,Huawei Band 7,Huawei,4499,8.3,8.1,14,1,1,1,0,AMOLED,18,8.5
+14,Oppo Band Style,Oppo,2999,7.9,7.6,12,1,1,1,0,AMOLED,22,7.9
+15,Garmin Vivosmart 5,Garmin,14999,9.1,9.0,7,1,1,1,0,OLED,24,9.1
+16,Amazfit Band 5,Amazfit,3499,8.0,7.9,15,1,1,1,0,AMOLED,24,8.2
+17,Xiaomi Smart Band 7,Xiaomi,3999,8.4,8.2,14,1,1,1,0,AMOLED,25,8.6
+18,boAt Xtend,boAt,2999,7.4,7.1,7,0,1,1,0,TFT,40,7.3
+19,boAt Storm Pro,boAt,3299,7.6,7.3,10,1,1,1,0,TFT,39,7.5
+20,Fire-Boltt Ninja Pro,Fire-Boltt,2299,7.2,7.0,7,1,1,1,0,TFT,38,7.1
+21,Fire-Boltt Talk 2,Fire-Boltt,2699,7.3,7.1,8,1,1,1,0,TFT,41,7.2
+22,Noise HRX Buzz,Noise,2199,7.1,6.9,7,1,0,1,0,TFT,37,7.0
+23,Realme Watch S,Realme,4999,7.8,7.6,12,1,1,1,1,TFT,45,7.9
+24,Amazfit GTS 2 Mini,Amazfit,6999,8.6,8.4,14,1,1,1,1,AMOLED,31,8.7
+25,Samsung Galaxy Fit 3,Samsung,6999,8.5,8.3,14,1,1,1,0,AMOLED,22,8.6
+26,Honor Band 7,Honor,4499,8.2,8.0,14,1,1,1,0,AMOLED,29,8.4
+27,Fitbit Luxe,Fitbit,10499,9.0,8.7,5,1,1,1,0,AMOLED,26,8.9
+28,OnePlus Watch SE,OnePlus,6999,8.0,7.9,10,1,1,1,1,AMOLED,44,8.1
+29,Oppo Watch Free,Oppo,5999,8.1,7.9,14,1,1,1,0,AMOLED,33,8.2
+30,Huawei Band 8,Huawei,4999,8.4,8.2,14,1,1,1,0,AMOLED,17,8.6
+31,boAt Lunar Connect,boAt,2799,7.5,7.3,10,1,1,1,0,TFT,37,7.4
+32,Noise ColorFit Ultra 3,Noise,3999,7.9,7.6,10,1,1,1,0,AMOLED,36,7.9
+33,Amazfit Bip U Pro,Amazfit,4999,8.2,8.0,9,1,1,1,1,TFT,31,8.3
+34,Redmi Watch 3 Active,Xiaomi,3999,7.8,7.7,12,1,1,1,0,TFT,35,7.9
+35,Dizo Watch 2,Dizo,1999,7.0,6.8,7,0,0,1,0,TFT,42,6.9
+36,Realme Watch 3,Realme,3499,7.6,7.4,10,1,1,1,0,TFT,40,7.6
+37,NoiseFit Halo,Noise,4499,7.9,7.7,7,1,1,1,0,AMOLED,43,7.8
+38,Honor Watch ES,Honor,5999,8.1,8.0,10,1,1,1,0,AMOLED,30,8.2
+39,Mi Watch Revolve Active,Xiaomi,8999,8.7,8.5,14,1,1,1,1,AMOLED,32,8.9
+40,Amazfit GTR Mini,Amazfit,9999,8.8,8.6,20,1,1,1,1,AMOLED,36,9.0
+41,Realme Band Classic,Realme,1799,7.1,6.9,9,1,0,1,0,TFT,28,7.0
+42,Noise ColorFit Caliber,Noise,2499,7.4,7.2,10,1,1,1,0,TFT,36,7.4
+43,boAt Wave Call,boAt,2699,7.3,7.1,8,1,1,1,0,TFT,38,7.2
+44,Fitbit Inspire 2,Fitbit,7999,8.8,8.5,10,1,1,1,0,AMOLED,23,8.8
+45,Honor Band 5,Honor,2999,7.9,7.7,14,1,1,1,0,AMOLED,22,7.9
+46,Amazfit Pop 3S,Amazfit,4499,8.0,7.8,10,1,1,1,0,AMOLED,33,8.0
+47,Oppo Band 2,Oppo,4999,8.2,8.0,14,1,1,1,0,AMOLED,29,8.3
+48,Samsung Galaxy Watch Active,Samsung,11999,8.9,8.7,14,1,1,1,1,AMOLED,38,9.0
+49,Garmin Venu Sq 2,Garmin,19999,9.2,9.1,11,1,1,1,1,OLED,38,9.3
+50,Mi Band 6,Xiaomi,2499,7.8,7.7,14,1,1,1,0,AMOLED,24,7.9
