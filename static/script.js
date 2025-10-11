@@ -12,12 +12,18 @@ function bindRange(id, viewId) {
 }
 
 // Bind all sliders
-["p_hr","p_steps","p_batt","p_sleep","p_gps","p_ecosys","p_sensors","p_conn"].forEach(id => {
+["p_hr", "p_steps", "p_batt", "p_sleep", "p_gps", "p_ecosys", "p_sensors", "p_conn"].forEach(id => {
   bindRange(id, id + "_v");
 });
 
 byId("prefForm").addEventListener("submit", async (e) => {
   e.preventDefault();
+
+  // Add loading state for better mobile UX
+  const submitBtn = e.target.querySelector('.btn-primary');
+  const originalText = submitBtn.textContent;
+  submitBtn.textContent = 'Finding recommendations...';
+  submitBtn.disabled = true;
 
   const currency = document.querySelector('input[name="currency"]:checked').value;
   const rawBudget = Number(byId("budget").value || 0);
@@ -51,13 +57,22 @@ byId("prefForm").addEventListener("submit", async (e) => {
     top_k: 4,
   };
 
-  const res = await fetch("/recommend", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload),
-  });
-  const data = await res.json();
-  renderResults(data.results || [], currency);
+  try {
+    const res = await fetch("/recommend", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    const data = await res.json();
+    renderResults(data.results || [], currency);
+  } catch (error) {
+    console.error('Error fetching recommendations:', error);
+    byId("results").innerHTML = "<p>Sorry, there was an error getting recommendations. Please try again.</p>";
+  } finally {
+    // Reset button state
+    submitBtn.textContent = originalText;
+    submitBtn.disabled = false;
+  }
 });
 
 function formatPriceINR(p, currency) {
@@ -92,7 +107,7 @@ function renderResults(items, currency) {
         </div>
         <div class="chips">${chips}</div>
         <div class="scores">
-          <span>Score: ${(r.final_score*100).toFixed(1)}%</span>
+          <span>Score: ${(r.final_score * 100).toFixed(1)}%</span>
           <span class="sep">|</span>
           <span>ML Base: ${r.ml_pred ?? ""}</span>
         </div>
