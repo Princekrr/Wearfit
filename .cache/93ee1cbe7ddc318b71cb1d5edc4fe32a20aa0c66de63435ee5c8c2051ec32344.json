@@ -1,0 +1,42 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Apple Apple Watch Ultra 2",
+      "source": "placeholder"
+    },
+    "reviews": null,
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo1OTU1Mzg3ODYwNTgwNzk5OjE3NjQ1MjI0ODY6c3BfYXRmOjMwMDUwMDYxOTkwMDgzMjo6MDo6&url=%2FSpigen-Modern-Strap-Designed-Apple%2Fdp%2FB07MFBLV3P%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.M7wzHEjpDi3_o70bXkyHie7S4EXwqSNcS4B_WR7avLNOY7RmqpCJ8SDSub82OfXI4eXBBvbdAvOGpWgJUdwu5a1YbVnkGIx_UTNpxgXUOkX4jgcuueBFOXWV3C9Xu6cuVY0W0GwMXCn6sf_HHN5QEB9gO0BCMN4gpT9Q0iNZ00E7m2Stxt7DZ1lor9f6EpyDOlKRt6qJZf0tOa2cu8rmXizLN7MDRtZVTonVS9kRbHb8_PE5pmFjQf4428zpbuTig21-dQPe53HA26iOvGcn6wSrNHBWaeFXRH3ZHU4cgiU.0LOz8IQIIMTpACzZ2urKC5bPon_Q2na2u24j5SmFHh4%26dib_tag%3Dse%26keywords%3DApple%2BApple%2BWatch%2BUltra%2B2%26nsdOptOutParam%3Dtrue%26qid%3D1764522486%26s%3Delectronics%26sr%3D1-1-spons%26aref%3DaIrETJhrGJ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=aIrETJhrGJ&sp_cr=ZAZ?tag=your-affiliate-tag",
+        "price": 1994.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/apple-watch-ultra-2-gps-cellular-49mm-titanium-case-blue-alpine-loop-small/p/itm5d47736e4e9a9?pid=SMWGTC2AQEHK4X44&lid=LSTSMWGTC2AQEHK4X44LZUCKT&marketplace=FLIPKART&q=Apple+Apple+Watch+Ultra+2&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=8539e0c5-11a2-42be-97aa-ff6afb45dae4.SMWGTC2AQEHK4X44.SEARCH&ppt=None&ppn=None&ssid=d8cyxheczk0000001764522486651&qH=32706c93e2c440a2&affid=your-affiliate-tag",
+        "price": 85999.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": false,
+      "links_fetched": true,
+      "errors": [
+        {
+          "component": "review_scraper",
+          "error_type": "no_reviews",
+          "message": "No reviews found from any source",
+          "timestamp": 1764522490.955603
+        }
+      ]
+    }
+  },
+  "timestamp": 1764522490.958033,
+  "ttl": 86400,
+  "expires_at": 1764608890.9580333
+}

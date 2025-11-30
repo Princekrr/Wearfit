@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Amazfit Amazfit GTR 4",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 8.6,
+      "total_count": 43,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 8.6,
+          "count": 43,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4MDAzMjg2Njc0Mjg4OTEwOjE3NjQ1MTU4MjY6c3BfYXRmOjMwMDczOTYxMTY3NTczMjo6MDo6&url=%2FTitan-Display-Functional-Magnetic-Smartwatch%2Fdp%2FB0FQBR21TV%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.QIrOaDskS8Ku7ukaOtF-4RU9ycXzGSYOAjPfuCOvQuROAH0rCBPVJKyQlshAP4CI9mlz6dIEFmnN0fjkM3CYACAJwj30paQ73Rsqst6SFgapiNK3Kyj5AyD2JvXIpWBDJ7lsHfiNxkdJfiUAbl1YEBCWNhm11Op7_ksi7PEqIknB_Fdcq9v4-Y3Hf3GiCZTpRk83kgAqSNufr9nj9YJz-J3jFRcMcicpjzPHYSbKsH2hpOgwZO1o3adv0gTePVc_IkXskdb4Bv30OGoJOLCiNJl6BbkofCW0FKdOjvcVkLE.9M06IXfT6nZBbIqgGvmDHisDVbGjZkHvXmf33dr6Cxk%26dib_tag%3Dse%26keywords%3DAmazfit%2BAmazfit%2BGTR%2B4%26nsdOptOutParam%3Dtrue%26qid%3D1764515826%26s%3Delectronics%26sr%3D1-1-spons%26aref%3DMNofxhfdwt%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=MNofxhfdwt&sp_cr=ZAZ"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToxNTg1NjUxMjE3OTk3NzQ1OjE3NjQ1MTU4MjY6c3BfYXRmOjMwMDczOTYxMTY3NTczMjo6MDo6&url=%2FTitan-Display-Functional-Magnetic-Smartwatch%2Fdp%2FB0FQBR21TV%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.YjOuIAIoNCB4qJMTWCii16k9BR55XboaNL5V22b_vD4GQLscU3Xuiuk7aPfeCPhOnvztIkB82r2ZEjVBpLKvJ6Wo3dJ9UIlKXeeokPUBTbL_kW-oMIOlV9SR1EahT6J6qvfdkEDZ2yzBWqeGSDcLw98Uia2iyAN3paRnwaVDAEBQ9rqyCjdBdalKdyuRerG2NrETN3ON04c2BR9DQk1v8bkjCphQd_3I0-OFLYz97TLStpUOm5oktfj1ukPX76LciSIqbaz8HyqGPChC0aqb95kR8Ey0aSFsWyhyF-kHWzk.xjqfc9j2VpKJ7f6QNmi7Gh5HIH2RSgS4oYUjTeGouuU%26dib_tag%3Dse%26keywords%3DAmazfit%2BAmazfit%2BGTR%2B4%26nsdOptOutParam%3Dtrue%26qid%3D1764515826%26s%3Delectronics%26sr%3D1-1-spons%26aref%3DMNofxhfdwt%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=MNofxhfdwt&sp_cr=ZAZ?tag=your-affiliate-tag",
+        "price": 7999.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/amazfit-gtr-4-1-43amoled-display-bluetooth-calling-6-satellite-gps-positioning-system-smartwatch/p/itm83c8e0f00437b?pid=SMWGHPZ8MZGER3QK&lid=LSTSMWGHPZ8MZGER3QKQSJZQW&marketplace=FLIPKART&q=Amazfit+Amazfit+GTR+4&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=b0a3cbb7-b716-4d0d-8aaa-96133b93edd5.SMWGHPZ8MZGER3QK.SEARCH&ppt=None&ppn=None&ssid=sjsz5obc9s0000001764515827384&qH=a3255e4dfc4fcd5e&affid=your-affiliate-tag",
+        "price": 15399.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764515831.0041678,
+  "ttl": 86400,
+  "expires_at": 1764602231.0041678
+}

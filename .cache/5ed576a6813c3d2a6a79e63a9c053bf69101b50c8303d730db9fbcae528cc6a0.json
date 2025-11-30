@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Amazfit Amazfit T-Rex 3",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 8.8,
+      "total_count": 1682,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 8.8,
+          "count": 1682,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/Amazfit-Outdoor-Military-Brightness-Resistance/dp/B0DCZ9PRCP/ref=sr_1_1?dib=eyJ2IjoiMSJ9.jaVLSLZRXgEDi9ZaH_u1kFTfC6FgLqVQw0-YhKf1XE_V__I1rBZauEW5lQamOCC63e3jH_6zyNhoTCTqPuzYneZqv2spv31bHkvSWvK2NJyvH0JX0Ei42cFqU5an9xiaYDZ_H14XlnLglZxk1-5a2p8amZFmzwMZqAnvZ-wWnESUkepTltaCLuaGzS-ipYy-SZ-AIvJn3IGOaDcTGwLlrEei7PFA-RawZUBrF0iwR1Z5pPsgq_Yb9ew1IcA0EriXzt-hobWVoMxbzjypQpJ8aQ21FRSFFHNhxYnLlOV95aA.Y6JG0OgADO1u8UgdQEaWagrQZPZl1BJBk_n2b9NM__8&dib_tag=se&keywords=Amazfit+Amazfit+T-Rex+3&nsdOptOutParam=true&qid=1764522475&s=electronics&sr=1-1"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/Amazfit-Outdoor-Military-Brightness-Resistance/dp/B0DCZ9PRCP/ref=sr_1_1?dib=eyJ2IjoiMSJ9.jaVLSLZRXgEDi9ZaH_u1kFTfC6FgLqVQw0-YhKf1XE_V__I1rBZauEW5lQamOCC63e3jH_6zyNhoTCTqPuzYneZqv2spv31bHkvSWvK2NJyvH0JX0Ei42cFqU5an9xiaYDZ_H14XlnLglZxk1-5a2p8amZFmzwMZqAnvZ-wWnESUkepTltaCLuaGzS-ipYy-SZ-AIvJn3IGOaDcTGwLlrEei7PFA-RawZUBrF0iwR1Z5pPsgq_Yb9ew1IcA0EriXzt-hobWVoMxbzjypQpJ8aQ21FRSFFHNhxYnLlOV95aA.4DZTJySO-yHkNw_N9lwXfIxq3sfg5pppTCZ1asabMIk&dib_tag=se&keywords=Amazfit+Amazfit+T-Rex+3&nsdOptOutParam=true&qid=1764522475&s=electronics&sr=1-1?tag=your-affiliate-tag",
+        "price": 19999.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/fire-boltt-rise-bluetooth-calling-47mm-1-85-metal-bod-rotating-crown-123-sports-smartwatch/p/itme16438ff2af16?pid=SMWGKVYJNGEXZEHJ&lid=LSTSMWGKVYJNGEXZEHJSVIZKS&marketplace=FLIPKART&q=Amazfit+Amazfit+T-Rex+3&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=en_bZycrKqGFzx9gflVOOv8vVngxCX_oATqiiy0p6OW1MiRt56ojxONEFXbyOYaxjf40WewM3PzcJsSzHjrahs73A%3D%3D&ppt=None&ppn=None&ssid=jgtd9vy9w00000001764522476180&qH=fa1b8c662f8e1465&affid=your-affiliate-tag",
+        "price": 1098.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764522480.0916636,
+  "ttl": 86400,
+  "expires_at": 1764608880.0916636
+}

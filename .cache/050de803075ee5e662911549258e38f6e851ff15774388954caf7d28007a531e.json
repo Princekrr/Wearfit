@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Fitbit Fitbit Charge 6",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 6.0,
+      "total_count": 12,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 6.0,
+          "count": 12,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToxNzQxNzU4MzE5OTI3MjA3OjE3NjQyNjk5MTA6c3BfYXRmOjMwMDEzNDMyMzYxMDAzMjo6MDo6&url=%2FZitel%25C2%25AE-Charger-Compatible-Fitbit-Charging%2Fdp%2FB0CQHBGVQG%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.bQXcGAM7mbNEDrMk-zEtf1XNR74Xy2nnPPjpeDpBtz6c3vnTwKNgNqKzpNc60pLXGMuYLHvHsc3r97ryCRUaI2N8lkyGMofQSw3aILRwM8dOn6hCUD5-Nih9BXCPMVUBVMjQsmYCvIPb2o6Ha4bx88W5Ss2wyvtPt6pqkeU42DHvN_pILX4XZVixay1NzFo4kBj4uLGJpy52qS9BcGNID8efhk6OsCrL_YOzAY5JTS3LYsrbODamBzG2w4RJl07YH0xX9HqmgyARlWXIG9LBTgzIUFa5PiX2c_3SUGbgZxo.actpl4TwwCRQyyp6K0-CIHQp6p2WHA2xet7mwij_hBE%26dib_tag%3Dse%26keywords%3DFitbit%2BFitbit%2BCharge%2B6%26nsdOptOutParam%3Dtrue%26qid%3D1764269910%26s%3Delectronics%26sr%3D1-1-spons%26aref%3DCyRhUFpSra%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=CyRhUFpSra&sp_cr=ZAZ"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/Fitbit-Charge-Porcelain-Silver-Aluminum/dp/B0CJB9C81Z/ref=sr_1_1?dib=eyJ2IjoiMSJ9.5bunyfaLb4aaPlbGi3ilILFUZ3Vi5xkXnumsGm2TZEm-2y8WG8DOusmdia7QjRTL3OKXzzy4aWOUyOAEQe7-kmN8lkyGMofQSw3aILRwM8eVhsWm-OLCPS30EY6x2zianBGkgtoOHeeivN3749AGlcW5Ss2wyvtPt6pqkeU42DHvN_pILX4XZVixay1NzFo4kBj4uLGJpy52qS9BcGNID8efhk6OsCrL_YOzAY5JTS1wiYDMBhHHWIrsGp82g07UCEdnHpOTyR_QPP2pdlxNMTzzCZct6nrb-a280_WG3mE.sn1d03Mx589PIDZG-2kqd3dRfEgth2yX9uyFd7enTtc&dib_tag=se&keywords=Fitbit+Fitbit+Charge+6&nsdOptOutParam=true&qid=1764269910&s=electronics&sr=1-1?tag=your-affiliate-tag",
+        "price": 13999.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/mokkomotto-65w-gan-charger-adapter-laptop-mobile-3-port-type-c-cable-65-w/p/itme110af8a99bae?pid=ACCHHB6DXW3NFK7P&lid=LSTACCHHB6DXW3NFK7POOUWYE&marketplace=FLIPKART&q=Fitbit+Fitbit+Charge+6&store=search.flipkart.com&srno=s_1_1&otracker=search&fm=organic&iid=en_ESZejYL4QdrE1TMLG1MyZTxKLPgD2rj_JpZalvBo2BkDLRpFCtS8vpRSTR79XGV5IS1LUOABQIYE31hAoUEgHg%3D%3D&ppt=None&ppn=None&ssid=axbs99i0r40000001764269911065&qH=5bda0753ab64b385&affid=your-affiliate-tag",
+        "price": 1998.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764269914.2852206,
+  "ttl": 86400,
+  "expires_at": 1764356314.2852206
+}

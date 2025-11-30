@@ -1,0 +1,56 @@
+{
+    "image_sources": [
+        {
+            "name": "google_images",
+            "enabled": true,
+            "api_key": "${GOOGLE_API_KEY}",
+            "search_engine_id": "${GOOGLE_SEARCH_ENGINE_ID}",
+            "endpoint": "https://www.googleapis.com/customsearch/v1"
+        },
+        {
+            "name": "bing_images",
+            "enabled": false,
+            "api_key": "${BING_API_KEY}",
+            "endpoint": "https://api.bing.microsoft.com/v7.0/images/search"
+        }
+    ],
+    "review_sources": [
+        {
+            "name": "amazon",
+            "enabled": true,
+            "base_url": "https://www.amazon.in",
+            "max_score": 5.0
+        },
+        {
+            "name": "flipkart",
+            "enabled": true,
+            "base_url": "https://www.flipkart.com",
+            "max_score": 5.0
+        }
+    ],
+    "retailers": [
+        {
+            "name": "amazon",
+            "enabled": true,
+            "base_url": "https://www.amazon.in",
+            "api_key": "${AMAZON_API_KEY}",
+            "affiliate_tag": "your-affiliate-tag"
+        },
+        {
+            "name": "flipkart",
+            "enabled": true,
+            "base_url": "https://www.flipkart.com",
+            "api_key": "${FLIPKART_API_KEY}",
+            "affiliate_tag": "your-affiliate-tag"
+        },
+        {
+            "name": "myntra",
+            "enabled": false,
+            "base_url": "https://www.myntra.com"
+        }
+    ],
+    "timeout": 5,
+    "max_parallel": 10,
+    "cache_ttl": 86400,
+    "overall_timeout": 10
+}

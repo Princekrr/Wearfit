@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Apple Apple Watch Series 10",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 7.4,
+      "total_count": 3956,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 7.4,
+          "count": 3956,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTozMzMyMDc0NTAyNTI3OTcyOjE3NjQ1MjI0ODY6c3BfYXRmOjMwMDQ1ODYwMDE3OTYzMjo6MDo6&url=%2FVEMIGON-Compatible-Protector-Ultra-Thin-Protective%2Fdp%2FB0DFM93JWD%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.1Nqm9BB8h_L_kGsNEfWTz1s8-s5AcMhhvZOCULxgxrSIdCs9y1KJl9DCI9UPB-ULPdnJkoi2SuRg71tKfOWZfoZG6tYr3PRD2mMFGRWHWDbTZXu6Wbd9htgjCwwY28TcZC3w0Lu6Hq3UPoQ5wfM7CzpzrvpdmR4umN-iYV6xPHdeWW9CoUHBZcJWVRcEY5xu7z1Z5SSoPl0bW8CsYAMcFb8wpvAcwo-OJreVeCysOAaCwmSBa-fDV6oqVNYWWvW9_SjUbiyByONIz5uHSX_ji_ae2ocdW5KsBOj1FUj37yM.-5QJCbtrE1R1Umr-avjmCkAq8tQ6xC8IO71IYBgGxxE%26dib_tag%3Dse%26keywords%3DApple%2BApple%2BWatch%2BSeries%2B10%26nsdOptOutParam%3Dtrue%26qid%3D1764522486%26s%3Delectronics%26sr%3D1-1-spons%26aref%3Drp6yI3WH9F%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=rp6yI3WH9F&sp_cr=ZAZ"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToxODk4NDQwMTQ4MDU5NjQ6MTc2NDUyMjQ4NjpzcF9hdGY6MzAwNDU4NjAwMTc5NTMyOjowOjo&url=%2FVEMIGON-Compatible-Protector-Ultra-Thin-Protective%2Fdp%2FB0DFM8DH7Z%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.uyeARqHlzFtAjNf3AUF7Acx6v_58rqXm7oQp0WPkpysdR0kBQ-yTbZn1zlnd5Ga7qYu7l1cfyjKwvkdAuVNgtEkX5-P04RAXtW64EF3k0QBDKc6vYjiwm3nAUAzlTp-9lomACe4aNAm0buvs43d3zNG-nRA1JHlyrzsmqVGMcEVsSDFbXx92bhc-OT0P0tybB9ej3uWbJFVPmdo71CvoXMrk-u2j0ya0eocrWKynHqrws7dZszjbP2bZz3DXRNtKecIoq-Ou3Dzk5fXGriv-Wyy4UCkwmJhy2m5uj-UCDxM.yPIwVOdvCjg5A_xZYdiVLktLQfGvrNa4la77pDzQGn4%26dib_tag%3Dse%26keywords%3DApple%2BApple%2BWatch%2BSeries%2B10%26nsdOptOutParam%3Dtrue%26qid%3D1764522486%26s%3Delectronics%26sr%3D1-1-spons%26aref%3DksBoID69Dp%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=ksBoID69Dp&sp_cr=ZAZ?tag=your-affiliate-tag",
+        "price": 422.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/apple-watch-series-10-gps-46mm-jet-black-aluminium-ink-sport-loop/p/itmd4e4478a97b36?pid=SMWH4JBWDFSZPHAM&lid=LSTSMWH4JBWDFSZPHAMZSOW3B&marketplace=FLIPKART&q=Apple+Apple+Watch+Series+10&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=5b47282b-544d-43ff-8ea6-6557aff0335a.SMWH4JBWDFSZPHAM.SEARCH&ppt=None&ppn=None&ssid=j42czlmhhc0000001764522486778&qH=e043a9879887be19&affid=your-affiliate-tag",
+        "price": 37999.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764522490.9602044,
+  "ttl": 86400,
+  "expires_at": 1764608890.9602044
+}

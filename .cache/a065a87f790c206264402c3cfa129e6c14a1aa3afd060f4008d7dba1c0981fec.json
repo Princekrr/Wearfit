@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Samsung Galaxy Watch 5",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 8.2,
+      "total_count": 1001,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 8.2,
+          "count": 1001,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/Samsung-Galaxy-Classic-Compatible-Android/dp/B0CCV8HMTF/ref=sr_1_1?dib=eyJ2IjoiMSJ9.Q38JucZUN-3k-_YvbIBo5d4l7ysevItdlwluo-Q9h80kmMAacKZVox8CPrQ72xvfosrjr1A8753cAMH-Ln7LTb7jOYGNgFL-bNvzl93Cfvrn_ZUvAS3Ha7up5766Pcxn2GzUvg4CtyeVYzeQzXxx2Guy3IBupZTBQdEx08x7wB6y7es757I8ZpILmn-b6Eh7jgYfIHueEv-JLa4CLuRelGeT1L57BBgd6lf3Cglsc0wEPHJcPNMKqPcy4T7pkk3sQurXrfSP5kAewdjWz2Sxai40O3S1WEGdeLlM0m7boCM.5XOXC01J_oWuLEJm3w1OU7sNSVu5Pnxry13J0GD_aJc&dib_tag=se&keywords=Samsung+Galaxy+Watch+5&nsdOptOutParam=true&qid=1764269679&s=electronics&sr=1-1"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo2ODY4MDY5NjM4NTYzNDoxNzY0MjY5Njc5OnNwX2F0ZjozMDA0NDcxNzY2OTk1MzI6OjA6Og&url=%2FFire-Boltt-Launched-Display-Bluetooth-Assistance%2Fdp%2FB0C496V772%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.Q38JucZUN-3k-_YvbIBo5d4l7ysevItdlwluo-Q9h80kmMAacKZVox8CPrQ72xvfoN9mcYVMPyBw_zzY10E570IngDRx2H2OXHCFq1GTchBxcBMiNOOwN_tuu8BVinJj4TltUSqzLN791ax4VQxJ1JrWCP1-2ib0XKyaVfD2s_zsHWB7PB3YHNbZMxorgOOS2umuuXJlQXB1cxRoFNqI4AeAhdRQPKNWx47lycqO2GUEPHJcPNMKqPcy4T7pkk3ssv9MXymGJzK9NAzBpDiYvURLpfX2l4gxc9A0Df4iadg.go6oK2biG9zIg1Chc3p6Ae6otbeoQjlrhWebiv5RK4s%26dib_tag%3Dse%26keywords%3DSamsung%2BGalaxy%2BWatch%2B5%26nsdOptOutParam%3Dtrue%26qid%3D1764269679%26s%3Delectronics%26sr%3D1-1-spons%26aref%3DE3YqWhNiGU%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=E3YqWhNiGU&sp_cr=ZAZ?tag=your-affiliate-tag",
+        "price": 1099.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/samsung-watch-5-44mmsuper-amoled-displaylte-calling-body-composition-tracking/p/itm73d90c8b95983?pid=SMWGH7W45SAFCCV4&lid=LSTSMWGH7W45SAFCCV46KCNIF&marketplace=FLIPKART&q=Samsung+Galaxy+Watch+5&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=e4b2f798-ddd1-45a7-9469-8e3d5bb5f86e.SMWGH7W45SAFCCV4.SEARCH&ppt=None&ppn=None&ssid=6tk58zbde80000001764269680060&qH=543210f29c042b3a&affid=your-affiliate-tag",
+        "price": 39999.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764269683.2860298,
+  "ttl": 86400,
+  "expires_at": 1764356083.28603
+}

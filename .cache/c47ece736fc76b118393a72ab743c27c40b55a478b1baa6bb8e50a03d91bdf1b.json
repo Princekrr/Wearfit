@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Apple Apple Watch Series 8",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 8.6,
+      "total_count": 734,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 8.6,
+          "count": 734,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/NEWTECHNO-Tough-Armor-Cover-Compatible/dp/B0BG2K5DDB/ref=sr_1_1?dib=eyJ2IjoiMSJ9.tOFTp_nf9yJuJ4tqHxqUxxM6M1bbyg9gq1EUxruQzRLvlYiusZLNqWD3ZEHlnSz2xH6uKZfNqjJLUjmjtLLwA4cNzEl-YUF_HCOdNzNI68dRB-GKEg73dr5Y7n20IPqH-XqxgW1hVVC1oogN0gxzKQ6ExX6JYV7l63FrLwpKgNhnkAbKiztdr7kD3ROvoPsPATMFlNz4WHtNts0BuFVktiMOUYlpZ2ZvZDtbtzDQUvopFOj4qpuY03VH-H7es2AdpjECD3f4_Pzyz09GIcAlK9DdY_AzfCudxbZG2oUo-Iw.f5f8uQ3eIiEej8FOtHgrCW_JBThpDiRW5NAKvZOFjlI&dib_tag=se&keywords=Apple+Apple+Watch+Series+8&nsdOptOutParam=true&qid=1764269679&s=electronics&sr=1-1"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/NEWTECHNO-Tough-Armor-Cover-Compatible/dp/B0BG2K5DDB/ref=sr_1_1?dib=eyJ2IjoiMSJ9.tOFTp_nf9yJuJ4tqHxqUxxM6M1bbyg9gq1EUxruQzRLvlYiusZLNqWD3ZEHlnSz2xH6uKZfNqjJLUjmjtLLwA4cNzEl-YUF_HCOdNzNI68dRB-GKEg73dr5Y7n20IPqHlgrMXz1CDhe_fvTQqz6k_ku2_hJsgdI2C8d-TL8kvP09JbA4jIO1GJLFKK898_7rATMFlNz4WHtNts0BuFVktuigpgFKwnvHD5sXXOc4esfGMIIZ_MkL5aBoEh6tT9tfy0fuqv1dMnhmYQhtotleMT8Lgzo2xocT42vK5LNQLX8.KLQHeUDT1q07RMZ4XPrvMV3ksB9CD_EkwJzDqS6YsFg&dib_tag=se&keywords=Apple+Apple+Watch+Series+8&nsdOptOutParam=true&qid=1764269679&s=electronics&sr=1-1?tag=your-affiliate-tag",
+        "price": 275.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/apple-watch-series-8-41mm-gps-cellular-ecg-app-temperature-sensor-crash-detection/p/itm55e0057073a2e?pid=SMWGHWZ2BYYBGZX8&lid=LSTSMWGHWZ2BYYBGZX8VX1G2F&marketplace=FLIPKART&q=Apple+Apple+Watch+Series+8&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=d8e507df-22d0-47f8-9cac-dc0e8f643c98.SMWGHWZ2BYYBGZX8.SEARCH&ppt=None&ppn=None&ssid=ze6plbz1og0000001764269679828&qH=46c089442b9e29bf&affid=your-affiliate-tag",
+        "price": 34999.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764269682.8298986,
+  "ttl": 86400,
+  "expires_at": 1764356082.8298986
+}

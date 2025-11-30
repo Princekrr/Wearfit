@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Oura Oura Ring Gen 4",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 6.4,
+      "total_count": 23,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 6.4,
+          "count": 23,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/MORUS-Protector-Compatible-RingConn-Accessories/dp/B0DV93CYMM/ref=sr_1_1?dib=eyJ2IjoiMSJ9.Y55ezCKUFPAb9qXpuPT6ILZvtrtrErJtSZiTYPQQPMOk1WfND8x5tRVhjorU5L1kk1QMM85OilqWRLjS-KSLZ8KU9iqR7-3sPjHDQrwcwKp3WtxX6zrHNmdGqZVCd97u3v0hfGL2UA29z50H_mA66w4rSucIe3o9HD0oxutT7cORMY-p4iJX6TasHecgSNaevRoMyH1NI7XSjLg149GY5Hh3J9LMGaX4oY2uChXnN5W8o_OGVaxlpjowvKO-uS230w6baykgtwYaQVtYWA4D_c9YG_9eEzosFdbOq2L3aW0.09j3VhZfr42p2rhOQEXw0KO099jnsJBgniwjEstokMM&dib_tag=se&keywords=Oura+Oura+Ring+Gen+4&qid=1764272317&s=electronics&sr=1-1"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/MORUS-Protector-Compatible-RingConn-Accessories/dp/B0DV93CYMM/ref=sr_1_1?dib=eyJ2IjoiMSJ9.Y55ezCKUFPAb9qXpuPT6ILZvtrtrErJtSZiTYPQQPMNcOGrtB8ZmOAZ_5ExkObs7rpcTZpOIb2PHNSd1G-79oba0FxAodjwjADtca9K9cvSYQlB-dY_eDocHIlPUSushtIU6N0Z6i0Oh-uiymYoz0G9zlrYMnR05LnD90ODeJn35tnq9PExxBHh-WJQKRyLvjvzrhtka2CE9VVlb4mF-aGWHzi9F2aZQTqYbZzdoQlFFEOhiRjGRknerjKgVgfQc0w6baykgtwYaQVtYWA4D_TVdYKIGUvRIACqYNgFFh_E.yblFj4uR3yi9Tz90jLqNjMnfF4uYaMzT-4UVca6QK98&dib_tag=se&keywords=Oura+Oura+Ring+Gen+4&qid=1764272317&s=electronics&sr=1-1?tag=your-affiliate-tag",
+        "price": 279.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/iga-collection-valentine-sterling-silver-cubic-zirconia-stone-fashion-platinum-plated-ring/p/itm11bde5091b810?pid=RNGHDHG8QDQAY3FS&lid=LSTRNGHDHG8QDQAY3FSHKOVDA&marketplace=FLIPKART&q=Oura+Oura+Ring+Gen+4&store=mcr&srno=s_1_1&otracker=search&fm=organic&iid=en_Kwsyj_6kdzo7nuXSy6FLfij1HJCCDXUzx1PwJXHYpGoYJeqS5UAvXfdBwAdZnkZvAP9owPWBdGrA2XY8AgUJQA%3D%3D&ppt=None&ppn=None&ssid=dxrkb4pink0000001764272318704&qH=21700760af1dcaba&affid=your-affiliate-tag",
+        "price": 269.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764272322.3895144,
+  "ttl": 86400,
+  "expires_at": 1764358722.3895144
+}

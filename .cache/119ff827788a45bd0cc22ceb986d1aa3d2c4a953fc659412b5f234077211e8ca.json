@@ -1,0 +1,35 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Garmin Garmin Forerunner 965",
+      "source": "placeholder"
+    },
+    "reviews": null,
+    "purchase_links": [
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/garmin-forerunner-965-smartwatch/p/itm301962bdf7c52?pid=SMWHFZYGMEHXHSUS&lid=LSTSMWHFZYGMEHXHSUSE9OCTJ&marketplace=FLIPKART&q=Garmin+Garmin+Forerunner+965&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=31265645-3283-4e9b-aa0f-c717beae3225.SMWHFZYGMEHXHSUS.SEARCH&ppt=None&ppn=None&ssid=yth7smmwps0000001764516230214&qH=60ebea30a08e9dd5&affid=your-affiliate-tag",
+        "price": 45990.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": false,
+      "links_fetched": true,
+      "errors": [
+        {
+          "component": "review_scraper",
+          "error_type": "no_reviews",
+          "message": "No reviews found from any source",
+          "timestamp": 1764516235.3957603
+        }
+      ]
+    }
+  },
+  "timestamp": 1764516235.414095,
+  "ttl": 86400,
+  "expires_at": 1764602635.4140952
+}

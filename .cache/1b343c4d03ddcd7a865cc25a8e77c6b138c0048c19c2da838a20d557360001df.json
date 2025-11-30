@@ -1,0 +1,42 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Garmin Garmin Enduro 3",
+      "source": "placeholder"
+    },
+    "reviews": null,
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/TELTREK-Hardness-Tempered-Protector-Compatible/dp/B0FYFMKBJ9/ref=sr_1_1?dib=eyJ2IjoiMSJ9.JzDbwkTX8q-cdNlxQL-s1QLXw1uFdB_XZKTF9jnHx7uBzEX9EG4gmSVxTq5PCKsG1iEY_AvrdsZ6ufYWx9hdYciNTuE7G7nZxdPwhm1kVBhTHHg4BBDPEJkwTVE3LIuOXkyD8Bf6RBubKlyY_kV08depdD6Nq0cxkp9N9onNd649boGq-n0PYHfg_0Ndz00CVaNT708_FhVvZVHxDyFjVQNmjODPN-f3KVxAkHbHcpABd84OpW3SahZ9DvjAus4mpkzgKNK3dIqXcxmcicu8et10F5MtQu9HrMsur8xhpvs.Sd4GOyvyUz3UcqHMp4ervkrdtQyQQh2km-Z0csAOjfc&dib_tag=se&keywords=Garmin+Garmin+Enduro+3&nsdOptOutParam=true&qid=1764516229&s=electronics&sr=1-1?tag=your-affiliate-tag",
+        "price": 239.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/garmin-forerunner-165-black-a04714-smartwatch/p/itm2ce0d01962783?pid=SMWHA25EY9HPAEDX&lid=LSTSMWHA25EY9HPAEDXUCSOOK&marketplace=FLIPKART&q=Garmin+Garmin+Enduro+3&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=82999576-5cc5-4ee8-927c-3cedf7e1a240.SMWHA25EY9HPAEDX.SEARCH&ppt=None&ppn=None&ssid=ti19s6k28g0000001764516230317&qH=6ab8d72a33537b6f&affid=your-affiliate-tag",
+        "price": 24990.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": false,
+      "links_fetched": true,
+      "errors": [
+        {
+          "component": "review_scraper",
+          "error_type": "no_reviews",
+          "message": "No reviews found from any source",
+          "timestamp": 1764516235.4046016
+        }
+      ]
+    }
+  },
+  "timestamp": 1764516235.4125917,
+  "ttl": 86400,
+  "expires_at": 1764602635.412592
+}

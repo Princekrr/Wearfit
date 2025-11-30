@@ -25,6 +25,10 @@ byId("prefForm").addEventListener("submit", async (e) => {
   submitBtn.textContent = 'Finding recommendations...';
   submitBtn.disabled = true;
 
+  // Show loading state in results area
+  const resultsRoot = byId("results");
+  resultsRoot.innerHTML = renderLoadingState();
+
   const currency = document.querySelector('input[name="currency"]:checked').value;
   const rawBudget = Number(byId("budget").value || 0);
   const budgetInr = currency === "USD" ? Math.round(rawBudget * FX) : rawBudget;
@@ -75,6 +79,15 @@ byId("prefForm").addEventListener("submit", async (e) => {
   }
 });
 
+function renderLoadingState() {
+  return `
+    <div class="loading-state">
+      <div class="loading-spinner"></div>
+      <p>Finding your perfect devices and enriching with reviews, images, and purchase links...</p>
+    </div>
+  `;
+}
+
 function formatPriceINR(p, currency) {
   if (currency === "USD") {
     // show both when USD chosen
@@ -98,14 +111,29 @@ function renderResults(items, currency) {
       r.gps ? "GPS" : null,
     ].filter(Boolean).map(c => `<span class="chip">${c}</span>`).join("");
 
+    // Build enrichment sections
+    const enrichment = r.enrichment || {};
+
+    // Image section
+    const imageHtml = renderImage(enrichment.image, r.name);
+
+    // Reviews section
+    const reviewsHtml = renderReviews(enrichment.reviews);
+
+    // Purchase links section
+    const linksHtml = renderPurchaseLinks(enrichment.purchase_links);
+
     return `
       <div class="card">
+        ${imageHtml}
         <div class="card-title">${r.name} <span class="brand">(${r.brand || "—"})</span></div>
         <div class="price">${formatPriceINR(r.price_inr, currency)}</div>
         <div class="meta">
           HR: ${Number(r.hr_accuracy).toFixed(1)} | Steps: ${Number(r.step_accuracy).toFixed(1)} | Battery: ${Number(r.battery_days).toFixed(1)}d
         </div>
         <div class="chips">${chips}</div>
+        ${reviewsHtml}
+        ${linksHtml}
         <div class="scores">
           <span>Score: ${(r.final_score * 100).toFixed(1)}%</span>
           <span class="sep">|</span>
@@ -114,4 +142,89 @@ function renderResults(items, currency) {
       </div>
     `;
   }).join("");
+}
+
+function renderImage(imageData, productName) {
+  if (!imageData || !imageData.url) {
+    // Fallback placeholder
+    return `
+      <div class="product-image-placeholder">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+          <circle cx="8.5" cy="8.5" r="1.5"></circle>
+          <polyline points="21 15 16 10 5 21"></polyline>
+        </svg>
+      </div>
+    `;
+  }
+
+  return `
+    <div class="product-image">
+      <img src="${imageData.url}" alt="${imageData.alt_text || productName}" loading="lazy" />
+    </div>
+  `;
+}
+
+function renderReviews(reviewsData) {
+  if (!reviewsData || !reviewsData.sources || reviewsData.sources.length === 0) {
+    return '';
+  }
+
+  const avgScore = reviewsData.average_score.toFixed(1);
+  const totalCount = reviewsData.total_count;
+
+  const sourcesHtml = reviewsData.sources.map(source => {
+    const score = source.score.toFixed(1);
+    const scorePercent = (source.score / 10) * 100;
+    return `
+      <div class="review-source">
+        <div class="review-source-header">
+          <span class="review-source-name">${source.source}</span>
+          <span class="review-score">${score}/10</span>
+        </div>
+        <div class="review-bar">
+          <div class="review-bar-fill" style="width: ${scorePercent}%"></div>
+        </div>
+        <div class="review-summary">${source.summary}</div>
+        <a href="${source.url}" target="_blank" rel="noopener noreferrer" class="review-link">View reviews (${source.count})</a>
+      </div>
+    `;
+  }).join("");
+
+  return `
+    <div class="reviews-section">
+      <div class="reviews-header">
+        <span class="reviews-title">Reviews</span>
+        <span class="reviews-avg">${avgScore}/10 <span class="reviews-count">(${totalCount} reviews)</span></span>
+      </div>
+      ${sourcesHtml}
+    </div>
+  `;
+}
+
+function renderPurchaseLinks(linksData) {
+  if (!linksData || linksData.length === 0) {
+    return '';
+  }
+
+  const linksHtml = linksData.map(link => {
+    const priceText = link.price ? `₹${Math.round(link.price).toLocaleString()}` : 'View price';
+    const availabilityClass = link.availability ? 'available' : 'unavailable';
+
+    return `
+      <a href="${link.url}" target="_blank" rel="noopener noreferrer" class="purchase-link ${availabilityClass}">
+        <span class="purchase-retailer">${link.retailer}</span>
+        <span class="purchase-price">${priceText}</span>
+      </a>
+    `;
+  }).join("");
+
+  return `
+    <div class="purchase-links-section">
+      <div class="purchase-links-title">Buy from</div>
+      <div class="purchase-links">
+        ${linksHtml}
+      </div>
+    </div>
+  `;
 }

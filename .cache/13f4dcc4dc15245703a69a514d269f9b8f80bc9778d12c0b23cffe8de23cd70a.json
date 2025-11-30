@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Xiaomi Mi Band 7",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 7.6,
+      "total_count": 2599,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 7.6,
+          "count": 2599,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/Amazfit-Activity-Fitness-Monitoring-Resistant/dp/B0B5TTLRBS/ref=sr_1_1?dib=eyJ2IjoiMSJ9.LUxJ_BpWu68FRKBeQPWI5cwZ_EL09oIu-OwtBVntQ8G4vOxruMEOuspKxkAO8PSY605aI__5t7Y9KJB8ViGlI6iGNb3oSvth0JjAyQGDk1jfrTUPXNr8vyqku5pDAsyOzdUm5ObBXV4mINTnDlBkaeBWKO2OS74axpef6JiZAi-4LtyFScExc2v0Ghcj74ppK7XP2ZcBrb37pmr1JRvKmh9eg_7Gip2fQL4xkHtmWbelMbXoCdDIYYiHz5z5laSv99IaViomp9qmqTKAYDSuXfa1DBEBTk2xIPK5lVpgzRo.NKRVeqftHWhK_7p0ZvJKgVld-mn2NLcDtrdRFdTVW7s&dib_tag=se&keywords=Xiaomi+Mi+Band+7&nsdOptOutParam=true&qid=1764269679&s=electronics&sr=1-1"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/Xiaomi-Tracking-Continuous-Monitoring-Resistant/dp/B091G3FLL7/ref=sr_1_1?dib=eyJ2IjoiMSJ9.hcaZmf3P9CQWUt54a9otaZcQ-z5nBOPi0-wn1oEXGr7CqjxcOhMxZ6xoweq6PUe8605aI__5t7Y9KJB8ViGlI562uIpJQRo7lVTaYUz1-eAEFHP-DdOtmzB-sm85mzsZRCzPN4Ck-CJN_Sq2rBAVRqbYJc5TXnUfCnv5_N2YZD1iaBhKn1z2hIf5oN5Xr-7kok50uU5vcBmoW7YFkrF-skjH82LMYq6A59B4dx4XLwAn1vgcizaaDiLf0GuknnY699IaViomp9qmqTKAYDSuXX2FKWf8D76bLO4e23G6mJg.yVHMGb5wFNXbiOR7Sczk9B8JvyeriXA5ZCyEx6LsREk&dib_tag=se&keywords=Xiaomi+Mi+Band+7&nsdOptOutParam=true&qid=1764269679&s=electronics&sr=1-1?tag=your-affiliate-tag",
+        "price": 3498.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/mi-smart-band-6-india-s-no-1-fitness/p/itm2e64c3538973d?pid=SBNHE6HHZKWEU7YE&lid=LSTSBNHE6HHZKWEU7YERWSVKL&marketplace=FLIPKART&q=Xiaomi+Mi+Band+7&store=ajy%2Fq7p&srno=s_1_1&otracker=search&fm=organic&iid=12d76b9c-bb83-4269-82dd-016325bdf8ab.SBNHE6HHZKWEU7YE.SEARCH&ppt=None&ppn=None&ssid=6uq7ta9b7k0000001764269679648&qH=2f7ba2ae10ff0d7b&affid=your-affiliate-tag",
+        "price": 2992.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764269682.8429906,
+  "ttl": 86400,
+  "expires_at": 1764356082.8429906
+}

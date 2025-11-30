@@ -1,0 +1,42 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Apple Apple Watch SE 3",
+      "source": "placeholder"
+    },
+    "reviews": null,
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo2NDg1MjQ4NDgxNzUwNzY3OjE3NjQ1MjI0ODY6c3BfYXRmOjMwMDgzNjc1NzMxMzMzMjo6MDo6&url=%2FFire-Boltt-Bluetooth-Calling-Assistance-Monitoring%2Fdp%2FB0B852Z6GY%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.v7bcTgFPWdXvxJWhA6JC9hXhGF3mHchplwuEXGs4inb_EvtENLZEPVy-JukaLdSh8hrhncwjGiuOGcRFwuDgduHUm6LJAgMfEg-yik3mcjMyrkQG6gWJ5h7AvWDMexw3pNJIf5HaqhIDqyptmnNRVlVTAs1rA8pSKjWY8eYNEtJy2_2WVppKca6TknmgZog-AX2ExOSG3Kjh3g5AteKiadHZh1aXBLDJG27R7bDV3x-p_2gJqB6wcp3VBfupSzap7UKE8pck2iT7_UtWh0gu2SpssNDYAhYHaKgv2WBWunM.YeHyNupkd_spHRCtrLJvF8O-420cecGVvFA5taia6FA%26dib_tag%3Dse%26keywords%3DApple%2BApple%2BWatch%2BSE%2B3%26nsdOptOutParam%3Dtrue%26qid%3D1764522486%26s%3Delectronics%26sr%3D1-1-spons%26aref%3DRaV6YFw7ex%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=RaV6YFw7ex&sp_cr=ZAZ?tag=your-affiliate-tag",
+        "price": 998.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/apple-watch-se-3-2025-gps-cellular-44mm-aluminium-case-midnight-sport-band-m-l/p/itm0e73abef18269?pid=SMWHFSWRRESBVB4B&lid=LSTSMWHFSWRRESBVB4BJ3YXMP&marketplace=FLIPKART&q=Apple+Apple+Watch+SE+3&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=7315bd5d-3d6e-403d-bf13-059b38037e3f.SMWHFSWRRESBVB4B.SEARCH&ppt=None&ppn=None&ssid=iqsidis9cg0000001764522486564&qH=226cdc852743634b&affid=your-affiliate-tag",
+        "price": 33900.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": false,
+      "links_fetched": true,
+      "errors": [
+        {
+          "component": "review_scraper",
+          "error_type": "no_reviews",
+          "message": "No reviews found from any source",
+          "timestamp": 1764522490.9548512
+        }
+      ]
+    }
+  },
+  "timestamp": 1764522490.9570222,
+  "ttl": 86400,
+  "expires_at": 1764608890.9570224
+}

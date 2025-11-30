@@ -1,0 +1,42 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Fitbit Fitbit Inspire 4",
+      "source": "placeholder"
+    },
+    "reviews": null,
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo3NTkzNzgxNDE5NjQ0NjEwOjE3NjQ1MTcxMjM6c3BfYXRmOjMwMDgzNjc1NzMxMzEzMjo6MDo6&url=%2FFire-Boltt-Bluetooth-Calling-Assistance-Monitoring%2Fdp%2FB0B854R7NS%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.Q0IG5-GfnjUAx_1yfzd4dF12LsEuTeZKz0hnhytZWwcGhIjXxmlMGMDsJj_GYkhgWgaQcvUGSb-RaFIkIPAr1bav5XtCSBIn94tAdKbR3MNVNzUt0dk1UwFUoDMwR0rtTJJJCgN53GTFIEMaevAAs1NdQIpN3hfB68jiRDJICyPygXo-0FFf6kdqgGPFTCPCbvyejP1IvMv4-76DrDf4YDIHZgZtFMCi4LZpbIRRRIEZfJKxF7IC9ciLCRjoxP-GJLVecuYi6N_peS4Qda0epmtCaxtj9IF56DNa8mtCGtc.aT_6oN2NlJFWsg53JeKklrWtU4I96Sy0PcHZ7hJfL0Y%26dib_tag%3Dse%26keywords%3DFitbit%2BFitbit%2BInspire%2B4%26nsdOptOutParam%3Dtrue%26qid%3D1764517123%26s%3Delectronics%26sr%3D1-1-spons%26aref%3DSnFvepumrU%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=SnFvepumrU&sp_cr=ZAZ?tag=your-affiliate-tag",
+        "price": 999.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/necesories-silicon-magnetic-folding-buckle-band-compatible-iwatch-42-44-45-46-49-mm-smart-watch-strap/p/itmc2b691e5c33be?pid=SBWH69J5GQHG3SJE&lid=LSTSBWH69J5GQHG3SJEZ5UUWD&marketplace=FLIPKART&q=Fitbit+Fitbit+Inspire+4&store=ajy&srno=s_1_1&otracker=search&fm=organic&iid=en_0Pwpm85mt-Rxw1U6y9paZm2NtvoqSsySNKUV2YLgAqiaoasUBcnAEXkbK8wRnBl7SsanWchFa8GTT5t6PLF0Bw%3D%3D&ppt=None&ppn=None&ssid=p7mk8ahu5c0000001764517121804&qH=16d85632d3ab1563&affid=your-affiliate-tag",
+        "price": 277.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": false,
+      "links_fetched": true,
+      "errors": [
+        {
+          "component": "review_scraper",
+          "error_type": "no_reviews",
+          "message": "No reviews found from any source",
+          "timestamp": 1764517125.476357
+        }
+      ]
+    }
+  },
+  "timestamp": 1764517125.4782765,
+  "ttl": 86400,
+  "expires_at": 1764603525.4782765
+}

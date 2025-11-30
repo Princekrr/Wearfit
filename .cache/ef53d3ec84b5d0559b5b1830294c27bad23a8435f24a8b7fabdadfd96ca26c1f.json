@@ -1,0 +1,42 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Amazfit Amazfit Band 7",
+      "source": "placeholder"
+    },
+    "reviews": null,
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToyMzc0ODkzODA2NDg5MDM2OjE3NjQ1MTU4MjY6c3BfYXRmOjMwMDgxNTMxMzM4ODkzMjo6MDo6&url=%2FULTRAHUMAN-AIR-Smart-Activity-Tracker-Fitness%2Fdp%2FB0D4YRPBJW%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.81GZd9n8UIwT5QRthphV-obJejVKknZq_iuTMFjU50pRSjSHUdmByFt0PMpka_5cgMqzPKlODjI9WA8Us72uht19XRd8l_COhrEE8eU4mhTSyeIFYxNeXepOLwmsd5hP_1wplOhJms9QNHTgYUjTqBODBFYG5g3e5Muuz2xIo_cyly_56y74ts_gtw7wekFM8kAB28vn_GWCI4lfTb7P5Yui_rOymKg_-fr1CtrRX4VmlC4A8jUgXvhdBfXHAaUdpcKbCN3bcTnQ3lRFnqyMotYBvntAUdpX_cRRoTLQNkU.zuS8DCaKUke9hTJFjE39vLl16vYZ5b7FjBpGkNIdSVE%26dib_tag%3Dse%26keywords%3DAmazfit%2BAmazfit%2BBand%2B7%26qid%3D1764515826%26s%3Delectronics%26sr%3D1-1-spons%26aref%3DM030shgMuq%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=M030shgMuq&sp_cr=ZAZ?tag=your-affiliate-tag",
+        "price": 19999.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/black-lovies-22-mm-silicon-pack-3-smart-watch-strap/p/itm9b67e359b35e4?pid=SBWH3YZRSXMCZHVS&lid=LSTSBWH3YZRSXMCZHVSJ6AHGW&marketplace=FLIPKART&q=Amazfit+Amazfit+Band+7&store=ajy%2Fvne%2F0wk&srno=s_1_1&otracker=search&fm=organic&iid=en_l2Ey5U2jhYtCj6Mb929OtDQcwZq8HYz22SNCavf1qg3sUrq6DmltsWxBkSpJr9iIsK8M-9VRMlrsJzv7I4i9iA%3D%3D&ppt=None&ppn=None&ssid=if5t7i11cw0000001764515827324&qH=acee628b3bfec1ee&affid=your-affiliate-tag",
+        "price": 294.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": false,
+      "links_fetched": true,
+      "errors": [
+        {
+          "component": "review_scraper",
+          "error_type": "no_reviews",
+          "message": "No reviews found from any source",
+          "timestamp": 1764515831.0463073
+        }
+      ]
+    }
+  },
+  "timestamp": 1764515831.0465431,
+  "ttl": 86400,
+  "expires_at": 1764602231.0465431
+}

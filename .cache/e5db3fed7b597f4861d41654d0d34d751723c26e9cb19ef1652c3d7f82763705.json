@@ -1,0 +1,42 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Amazfit Amazfit GTS 4",
+      "source": "placeholder"
+    },
+    "reviews": null,
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/MELFO-Smart-Watch-Compatible-Amazfit/dp/B0BWK4X3RQ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.i88sKHMVf4ap8Vk_OTIjRTG7KtOGHnhsdP0WWb056r5NQkAtCrR1Z_688Ft97Fto7YVGnt8QyvEwCljbyGNUqUkk1n5IGtULXzUmI5H-7muwKIcPjvfXnxPmapv34gBS-u9WsBnU8yHysZ4d8J9EGPCw5svlI-VkcR_7z0B8fqHJMe_l7sIVuQn5DR0DM5CF99h6qPzh_vQUFlpbXUVSigEKTRkGlL1ge2G_fcENX0P-u9uoPWwQaLCBQ1ib3M38OVIGu4ioz8Xk81vVvdhEw2LPIivE72WCWE0eGEloN5g.RT8BSJhRYieB9vpe4cjr4C9vGQvxYIjvSxQZSgC18OI&dib_tag=se&keywords=Amazfit+Amazfit+GTS+4&nsdOptOutParam=true&qid=1764517123&s=electronics&sr=1-1?tag=your-affiliate-tag",
+        "price": 219.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/amazfit-gts-2-mini-smartwatch/p/itma552fda179e16?pid=SMWH7GDMPHSD4TTG&lid=LSTSMWH7GDMPHSD4TTG13LJD7&marketplace=FLIPKART&q=Amazfit+Amazfit+GTS+4&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=cd41eefe-1cab-4ed2-ada1-a47d673483f9.SMWH7GDMPHSD4TTG.SEARCH&ppt=None&ppn=None&ssid=0smubt69uo0000001764517121605&qH=7552b3b8ede75923&affid=your-affiliate-tag",
+        "price": 5937.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": false,
+      "links_fetched": true,
+      "errors": [
+        {
+          "component": "review_scraper",
+          "error_type": "no_reviews",
+          "message": "No reviews found from any source",
+          "timestamp": 1764517125.4760802
+        }
+      ]
+    }
+  },
+  "timestamp": 1764517125.476554,
+  "ttl": 86400,
+  "expires_at": 1764603525.4765542
+}

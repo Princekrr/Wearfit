@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "Fitbit Fitbit Charge 5",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 8.6,
+      "total_count": 287,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 8.6,
+          "count": 287,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/Magnetic-Charger-Replacement-Smartwatch-Charging/dp/B09C344MLB/ref=sr_1_1?dib=eyJ2IjoiMSJ9.xgR51bV-f1TVX-dIazGQwiSpMaun3GRYC5EMfPLzmD_vqJ5CjYAWwpY3pxdgCioDYjCdb467h5_V4Xqg5etzy1J2Ax9STsUyZKu7TJExNxAqWqWP4GB2DY7WJ29G-6lZ0IsBr7BdRHxdeVwaXYMZMU-xq4EvrwU3pjofbp0WK_y2qZTWk1k92jVpwW6FYS_0nYBX_GzBzE3dKs1f-iDZZLxI_A7S4BGownI8dIm6EzzJV_g11YlGCIeWdhGXjANkMFvd1-Qv0JDTOKQZ_KvI6g8ChPvMCleWBNTd-rTPkyU.CQI9dyaskNRhn2sVEeTl2fjEtHiH3IUcitj7nsaa5EY&dib_tag=se&keywords=Fitbit+Fitbit+Charge+5&nsdOptOutParam=true&qid=1764269676&s=electronics&sr=1-1"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/Magnetic-Charger-Replacement-Smartwatch-Charging/dp/B09C344MLB/ref=sr_1_1?dib=eyJ2IjoiMSJ9.xgR51bV-f1TVX-dIazGQwiSpMaun3GRYC5EMfPLzmD_vqJ5CjYAWwpY3pxdgCioDYjCdb467h5_V4Xqg5etzy1J2Ax9STsUyZKu7TJExNxAqWqWP4GB2DY7WJ29G-6lZH6qIOKOS9miok8J9BEa77vDyN3K6DC94hvnFLaAWufC2qZTWk1k92jVpwW6FYS_0nYBX_GzBzE3dKs1f-iDZZLxI_A7S4BGownI8dIm6EzzJV_g11YlGCIeWdhGXjANkMFvd1-Qv0JDTOKQZ_KvI6g8ChPvMCleWBNTd-rTPkyU.g9v33fipR7NrYf9isINvlVydX5l6ZAyg8rzaWTbc7Hg&dib_tag=se&keywords=Fitbit+Fitbit+Charge+5&nsdOptOutParam=true&qid=1764269676&s=electronics&sr=1-1?tag=your-affiliate-tag",
+        "price": 299.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/big-wings-22mm-premium-metal-buckle-silicone-strap-compatible-boat-watch-flash-lunar-connect-pro-wave-neo-smart/p/itm2f784d3ac7e8b?pid=SBWH4ZCYBGEDNJ3Z&lid=LSTSBWH4ZCYBGEDNJ3ZSRH43Y&marketplace=FLIPKART&q=Fitbit+Fitbit+Charge+5&store=ajy&srno=s_1_1&otracker=search&fm=organic&iid=en_KD-zajtuVGclDZbdyfWx0hmO3j1DBoGLjSQ7DF95LTMHGsRse7M1d1h2CjJeCoFko3rpL68SYW_T3atKdCKv5g%3D%3D&ppt=None&ppn=None&ssid=jh3dcius340000001764269676439&qH=4063575e3a3ad4e6&affid=your-affiliate-tag",
+        "price": 433.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764269678.8022044,
+  "ttl": 86400,
+  "expires_at": 1764356078.8022046
+}

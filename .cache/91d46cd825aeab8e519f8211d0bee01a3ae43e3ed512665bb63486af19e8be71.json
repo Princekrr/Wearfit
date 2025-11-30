@@ -1,0 +1,47 @@
+{
+  "data": {
+    "image": {
+      "url": "https://via.placeholder.com/400x400?text=No+Image+Available",
+      "alt_text": "WHOOP WHOOP 4.0",
+      "source": "placeholder"
+    },
+    "reviews": {
+      "average_score": 8.2,
+      "total_count": 1318,
+      "sources": [
+        {
+          "source": "amazon",
+          "score": 8.2,
+          "count": 1318,
+          "summary": "No review summary available",
+          "url": "https://www.amazon.in/WHOOP-Peak-Membership-Personalized-Healthspan/dp/B0DY2SWV16/ref=sr_1_1?dib=eyJ2IjoiMSJ9.GskrmCtUilX7t-GtDnE0FvfDhfaMJD1Ryx7ibTKRSgzsR7_mvevetFwew97zPRU6V0P56uHQquIKPMmO4dX9eNqqLgFgvpLSwQgik4byuckKE7cgC5ij4ib3sRW4P4XVQOPH04xj8H8pQIwz5xgWgRqfTkZcbOrHJUwXJRKStqsChcJf7plWhpw_JgX2qZiM70BqePKIl-1WulY1sqZsuP26gG4Vf5yQN6qqVsV9Rvpe8fs0c7wC2o4KeQNoj7XHDeVyeiuGZOwPzvzzjTBk1poVO5fX9L3bGSckI4fWub8.FQSXwReLhfPQ-kwdBIbODeXBt5TQXfJgazSs_WzOxd4&dib_tag=se&keywords=WHOOP+WHOOP+4.0&qid=1764515826&s=electronics&sr=1-1"
+        }
+      ]
+    },
+    "purchase_links": [
+      {
+        "retailer": "amazon",
+        "url": "https://www.amazon.in/WHOOP-Peak-Membership-Personalized-Healthspan/dp/B0DY2SWV16/ref=sr_1_1?dib=eyJ2IjoiMSJ9.GskrmCtUilX7t-GtDnE0Fiz1un3HKTDVb8k9N_tD5RLSYaDKUX5iTUWqfhS4WSW2ri7ojdBMxxf6pjj2KRYLQomqNOmgATcdOcrMb7f4E69_eLg2Ah_57IMRx58q_96vMHZ4waub-UjfpETpnJbQkhqfTkZcbOrHJUwXJRKStqsChcJf7plWhpw_JgX2qZiMCLhA9Ynd8d-9dnpyUCvnra4DoJ6vUqEfYspaq-jHKL82P6fspfrBVop_TdXmz6zYHiASbGo4lJEjYWbDS8G8KtfiNf-HXjLBq3lNH14ih1I.AXGJ-EKr0V4rvZnkuYzgy3MtcuJb8otfJV88Il8r444&dib_tag=se&keywords=WHOOP+WHOOP+4.0&qid=1764515826&s=electronics&sr=1-1?tag=your-affiliate-tag",
+        "price": 23990.0,
+        "currency": "INR",
+        "availability": true
+      },
+      {
+        "retailer": "flipkart",
+        "url": "https://www.flipkart.com/samsung-galaxy-fit3-amoled-display-aluminium-body-upto-13day-battery-5atm-ip68/p/itm5d52a219c74a5?pid=SMWGY6YRYKY3GXQU&lid=LSTSMWGY6YRYKY3GXQURNE9WV&marketplace=FLIPKART&q=WHOOP+WHOOP+4.0&store=ajy%2Fbuh&srno=s_1_1&otracker=search&fm=organic&iid=6919ffa4-1541-4407-b987-b550cc0bbaaa.SMWGY6YRYKY3GXQU.SEARCH&ppt=None&ppn=None&ssid=5liwbd5jc00000001764515827349&qH=8bd639325673aa6a&affid=your-affiliate-tag",
+        "price": 3499.0,
+        "currency": "INR",
+        "availability": true
+      }
+    ],
+    "enrichment_status": {
+      "image_fetched": true,
+      "reviews_fetched": true,
+      "links_fetched": true,
+      "errors": []
+    }
+  },
+  "timestamp": 1764515830.4901886,
+  "ttl": 86400,
+  "expires_at": 1764602230.4901888
+}
